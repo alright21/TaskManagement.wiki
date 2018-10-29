@@ -1,6 +1,6 @@
 Welcome to the TaskManagement wiki!
 
-##Nome del gruppo: Solo Numeri 0
+## Nome del gruppo: Solo Numeri 0
 
 Partecipanti:
 - Agnello Michele
