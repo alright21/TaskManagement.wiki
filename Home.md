@@ -6,7 +6,7 @@ Partecipanti:
 - Agnello Michele
 - Carrer Vanes
 - Da Dalt Francesco
-- Giust Alberto ainter21
+- Giust Alberto: ainter21
 - Salvaterra Amanda-Asia
 
 Apiary: https://taskmanagement3.docs.apiary.io/#
